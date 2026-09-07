@@ -43,10 +43,10 @@ jobs:
           push: true
           tags: lsg93080/vitrina-frontend:latest
           build-args: |
-            VITE_API_URL=https://vitrina.diinf.usach.cl/vitrina/api/v1
-            VITE_AUTH_SERVICE_URL=https://vitrina.diinf.usach.cl/auth/api/v1
-            VITE_CLOUD_MODULE_URL=https://vitrina.diinf.usach.cl/cloud/
-            VITE_HOST_URL=https://vitrina.diinf.usach.cl/home/
+            VITE_API_URL=/vitrina/api/v1
+            VITE_AUTH_SERVICE_URL=/auth/api/v1
+            VITE_CLOUD_MODULE_URL=/cloud/
+            VITE_HOST_URL=/home/
             VITE_FIREBASE_API_KEY=${{ vars.VITE_FIREBASE_API_KEY }}
             VITE_FIREBASE_AUTH_DOMAIN=${{ vars.VITE_FIREBASE_AUTH_DOMAIN }}
             VITE_FIREBASE_PROJECT_ID=${{ vars.VITE_FIREBASE_PROJECT_ID }}
